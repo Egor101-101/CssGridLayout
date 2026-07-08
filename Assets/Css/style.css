@@ -1,72 +1,193 @@
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
+    
+    font-family: Inter;
+    margin-bottom: 30px;
+    
 }
 
 header {
-    color: white;
-    background-color: darkgray;
-    background-size: cover;
-    width: 100vw;
-    padding: 100px;
     text-align: center;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-    border: 1px solid white;
-    padding: 20px 40px;
 }
 
 h1 {
-    font-size: 2rem;
-    margin-bottom: 1em;
-}
-
-h2 {
-    margin-bottom: 1em;
-    display: flex;
-    flex-direction: column;
+    font-size: 64px;
+    color: #35414B;
+    font-weight: 600;
 }
 
 p {
-    font-size: 1rem;
-    margin-bottom: 1em;
+    color: #4E5A65;
 }
 
-main {
-    width: 100vw;
-    padding: 100px;
+.padding {
+    padding: 15px;
+}
+
+.margin-top {
+    margin-top: 50px;
+}
+
+.width {
+    width: 801px;
+    margin: 0 auto;
+    margin-bottom: 30px;
     text-align: center;
-
-    display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
-
 }
 
-article {
+.widthP {
+    width: 500px;
+    margin: 0 auto;
+    margin-bottom: 30px;
     text-align: center;
-    font-size: medium;
-
-    width: 33.33%;
-
-    display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
 }
 
-.flexParent {
-    display: flex;
+.logo {
+    font-family: Josefin Sans;
+    color: black;
 }
 
-.flexChild {
-    padding: 5%;
+.navBtn {
+    padding-right: 3em;
+
+    background-color: rgba(28, 28, 28, 0);
+    border: none;
+
+    cursor: pointer;
+}
+
+.loginBtn {
+    padding: 10px;
+    padding-right: 1em;
+    
+    color: #794CFF;
+    background-color: #ECE5FF;
+    transition: background-color 0.2s linear 0.25s;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.loginBtn:hover {
+    background-color: #e2c4fa ;
+}
+
+.saleG {
+    padding: 8px;
+    display: inline;
+
+    color: white;
+    background-color: #81C43B;
+
+    border: none;
+    border-radius: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.saleLG {
+    padding: 8px;
+    display: inline;
+
+    background-color: #F2F9EB;
+    box-shadow: -50px 0 0 #F2F9EB;
+
+    border: none;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.reg {
+    padding: 15px;
+    display: inline;
+    
+    color: #97A5B5;
+    background-color: white;
+    box-shadow: 0 0 1px #35414B;
+    border: none;
+}
+
+.regBtn {
+    padding: 15px;
+    display: inline;
+
+    color: #ECE5FF;
+    background-color: #794CFF;
+    transition: background-color 0.2s linear 0.25s;
+
+    border: none;
+    border-radius: 0 5px 5px 0;
+    width: 160px;
+    height: 50px;
+
+    cursor: pointer;
+}
+
+.regBtn:hover {
+    background-color: #442a91;
+}
+
+.imgHeader {
+    margin: 50px;
+    width: 920px;
+    height: 654px;
+
+    top: 592px;
+    left: 260px;
+
+    opacity: 1;
+}
+
+.grid-nav {
+    display: grid;
+    grid-template-columns: 20% 60% 21%;
+    grid-template-rows: 50px 50px;
+}
+
+.grid-logo {
+    display: grid;
+    grid-template-columns: 100% 60% 21%;
+    grid-template-rows: 50px 50px;
+}
+
+.thick {
+    font-weight: bolder;
+}
+
+.grid-logo {
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+}
+
+.google {
+    margin: 50px;
+    width: 80px;
+    height: 26px;
+}
+
+.airbnb {
+    margin: 50px;
+    width: 80px;
+    height: 25px;
+}
+
+.facebook {
+    margin: 50px;
+    width: 77px;
+    height: 15px;
+}
+
+.hubspot {
+    margin: 50px;
+    width: 80px;
+    height: 23px;
+}
+
+.slack {
+    margin: 50px;
+    width: 80px;
+    height: 30px;
 }
